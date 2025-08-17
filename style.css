@@ -1,0 +1,134 @@
+:root {
+  --main-color: #37517e;
+}
+
+.hero-section {
+  background-color: var(--main-color);
+}
+.navbar a {
+  color: white !important;
+}
+.dropdown-menu a {
+  color: black !important;
+}
+.animate-image {
+  animation: move 1s linear alternate infinite;
+}
+@keyframes move {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-10px);
+  }
+}
+.text-blue {
+  color: var(--main-color) !important;
+}
+.gray-line {
+  width: 150px;
+  height: 2px;
+  background-color: lightgray;
+  margin: auto;
+  position: relative;
+}
+.blue-line {
+  width: 40%;
+  height: 2px;
+  background-color: var(--bs-info);
+  margin: auto;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.bg-blue {
+  background-color: var(--main-color) !important;
+}
+.work-card img {
+  transition: all 0.4s;
+}
+
+.content {
+  z-index: 111;
+}
+
+.work-card {
+  overflow: hidden;
+}
+.work-card:hover img {
+  transform: scale(1.1);
+}
+
+.work-card:hover .content {
+  transform: translateY(-20px);
+}
+.work-card .content {
+  transition: all 0.4s;
+}
+
+.cta-hero {
+  height: 50vh;
+  display: flex;
+  text-align: center;
+  color: #37517e;
+  background: linear-gradient(rgba(13, 110, 253, 0.5), rgba(13, 110, 253, 0.5)),
+    url(https://bootstrapmade.com/content/demo/Arsha/assets/img/bg/bg-8.webp)
+      center/cover no-repeat fixed;
+}
+
+.cat-button {
+  color: white;
+  border: 2px solid white;
+}
+
+.cta-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 40vh;
+}
+.h-cat {
+  text-align: left !important;
+}
+
+.p-cat {
+  text-align: left;
+}
+.image-animation {
+  overflow: hidden;
+}
+
+.overlay {
+  bottom: -90px;
+  transition: all 0.3s;
+  background-color: rgba(255, 255, 255, 0.8);
+}
+
+.image-animation:hover .overlay {
+  bottom: 0px;
+}
+
+.social-icons i {
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.5s;
+  cursor: pointer;
+}
+
+.social-icons i:hover {
+  background-color: var(--bs-info);
+  color: white;
+}
+
+.mera-text {
+  font-size: 0.9rem;
+}
+
+.thera-text {
+  font-size: 1rem;
+}
